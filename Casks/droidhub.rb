@@ -1,6 +1,6 @@
 cask "droidhub" do
-  version "0.4.0"
-  sha256 "c6ab13bab84be227993bcda78eb5cd8cf25f29962c6df0a1da061ce705c64423"
+  version "0.5.0"
+  sha256 "cb2936e48409cafe171d3ed2bbdcf23833c09216ec468700494e0931f15f6a52"
 
   url "https://github.com/eduardoborges/droidhub/releases/download/v#{version}/DroidHub.dmg"
   name "DroidHub"
