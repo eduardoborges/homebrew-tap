@@ -2,10 +2,10 @@ class Yabai < Formula
   desc "Tiling window manager for macOS based on binary space partitioning"
   homepage "https://github.com/eduardoborges/yabai"
   url "https://github.com/eduardoborges/yabai.git",
-      revision: "8467dc8a94f9b9b88f027f4fc3abe4b221e3dee3"
+      revision: "c39d1d490e73185d1cefa487c681bd0536770d52"
   version "7.1.25"
   license "MIT"
-  revision 3
+  revision 4
   head "https://github.com/eduardoborges/yabai.git", branch: "master"
 
   depends_on xcode: :build
