@@ -1,6 +1,6 @@
 cask "obsidian-swift" do
-  version "0.1.0"
-  sha256 "bcc5aa283d953a302ab4a42a7883d33178ab2187a64ba4012136cfadd071e264"
+  version "0.2.0"
+  sha256 "d2e87621f7adc681b2235f94679fa4dac7dd0a132c497e6a0ce3faea3ec8abb8"
 
   url "https://github.com/eduardoborges/obsidian-swift/releases/download/v#{version}/ObsidianSwift.dmg"
   name "Obsidian Swift"
